@@ -755,7 +755,7 @@ struct _GLFWplatform
     void (*waitEventsTimeout)(double);
     void (*postEmptyEvent)(void);
     // Hazel
-    void (*setWindowTitleBar)(_GLFWwindow*,GLFWbool);
+    void (*setWindowTitlebar)(_GLFWwindow*,GLFWbool);
     // EGL
     EGLenum (*getEGLPlatform)(EGLint**);
     EGLNativeDisplayType (*getEGLNativeDisplay)(void);
